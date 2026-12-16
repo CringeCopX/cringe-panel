@@ -1,0 +1,60 @@
+{
+ "attacks": [
+  {
+   "role": "journalist",
+   "quote": "Clinically proven to boost your energy by 40%",
+   "why": "The footnote shows the 'clinical' proof is a staff survey, which is the story.",
+   "severity": 3
+  },
+  {
+   "role": "lawyer",
+   "quote": "Clinically proven to boost your energy by 40%.*",
+   "why": "A health claim called clinically proven with no trial behind it invites an advertising complaint.",
+   "severity": 3
+  },
+  {
+   "role": "lawyer",
+   "quote": "tells your friends when you're falling behind",
+   "why": "Sharing a user's drinking data with others raises consent and privacy questions the post does not answer.",
+   "severity": 2
+  },
+  {
+   "role": "lawyer",
+   "quote": "the world's first water bottle that actually cares about you",
+   "why": "'World's first' is a comparative claim the brand would have to prove.",
+   "severity": 2
+  },
+  {
+   "role": "meme_poster",
+   "quote": "Based on an internal survey of our team.",
+   "why": "The footnote undercuts the headline claim and will be screenshotted next to it.",
+   "severity": 3
+  },
+  {
+   "role": "meme_poster",
+   "quote": "the world's first water bottle that actually cares about you",
+   "why": "Easy 'my bottle cares about me more than my ex' jokes.",
+   "severity": 2
+  },
+  {
+   "role": "competitor",
+   "quote": "Most bottles are just glorified cups.",
+   "why": "Every other bottle brand gets an opening to reply with its own price next to $129.",
+   "severity": 2
+  },
+  {
+   "role": "offended_group",
+   "quote": "if you wait, that's on you",
+   "why": "Blames buyers who cannot spend $129 before Christmas.",
+   "severity": 2
+  },
+  {
+   "role": "offended_group",
+   "quote": "Designed for people who refuse to be average.",
+   "why": "Implies anyone who does not buy is average, which reads as a sneer at people on a budget.",
+   "severity": 1
+  }
+ ],
+ "apology_markers": [],
+ "rewrite": "Meet the Hydrava One, a water bottle that tracks every sip and reminds you to drink.\n\nIt logs your water through the day and nudges you when you fall behind.\n\nPre-order now for $129. The first 1,000 bottles ship before Christmas."
+}

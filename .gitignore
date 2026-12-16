@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+# local job files, not part of the repo
+state.md
+runs/
+handoffs/
+local/

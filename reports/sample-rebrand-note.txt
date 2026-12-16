@@ -1,0 +1,64 @@
+AUTOMATED CRITIQUE, NOT A FACT: simulated hostile readers, checked by code. It predicts nothing.
+Cringe Panel 0.1.0 | mode: bot | model label: grok-bot | draft sha256: a6165f7ea309
+The risk score is the sum of severities of attacks whose quote is word for word in the text, capped at 10.
+It counts quoted attacks. It is not a prediction of backlash.
+
+DRAFT
+  Risk score: 10 / 10  (9 attacks passed quote-lock, 0 dropped; severity sum before the cap: 19)
+  Journalist: 5
+    [severity 3] "prices go up 15% from Monday"
+        The headline writes itself: a dairy renames itself and hands customers the bill for the new
+        cartons.
+    [severity 2] "Oatvale Dairy is now OVLE"
+        A 62-year-old name swapped for four capital letters is an easy brand-blunder story.
+  Meme poster: 3
+    [severity 2] "drops the vowels because the future doesn't need them"
+        Screenshot bait: replies will rewrite the whole post without vowels.
+    [severity 1] "OVLE. Milk, evolved."
+        Invites 'evolved into what' jokes and cow memes under every post.
+  Competitor: 2
+    [severity 2] "The cow is gone from the logo too"
+        A rival can post a photo of its own cows and a 'we kept ours' line the same day.
+  Lawyer: 4
+    [severity 3] "we've never used a single artificial ingredient, ever"
+        An absolute claim about 62 years of products that one old recipe or supplier record can
+        disprove.
+    [severity 1] "Our milk tastes exactly the same"
+        A product claim stated as fact; harmless unless the recipe or supplier changed with the
+        cartons.
+  Most likely offended group: 5
+    [severity 3] "the people who complain about rebrands are usually the same people who still print their emails"
+        Mocks older and loyal customers, the group most likely to dislike the change, before they
+        say anything.
+    [severity 2] "Think of it as investing in the future of dairy"
+        Tells customers on tight budgets that a price rise is an investment they should feel good
+        about.
+
+SAFER REWRITE (one rewrite, proposed by the model, not checked for facts)
+  Some news from Oatvale Dairy. After 62 years, we're updating our name and look: Oatvale Dairy is
+  now OVLE. The milk and the people behind it stay the same.
+
+  We know a familiar name matters, and some of you will miss the old one and the cow on the logo.
+  Tell us what you think by replying here.
+
+  The new cartons cost more to make, so prices will rise 15% from Monday. We're telling you now so
+  it isn't a surprise.
+
+  OVLE. Same milk, new name.
+
+REWRITE
+  Risk score: 4 / 10  (3 attacks passed quote-lock, 0 dropped; severity sum before the cap: 4)
+  Journalist: 2
+    [severity 2] "The new cartons cost more to make, so prices will rise 15% from Monday."
+        Still a story: the rebrand's cost is passed to shoppers, though the post now says it
+        plainly.
+  Meme poster: 1
+    [severity 1] "Oatvale Dairy is now OVLE"
+        The vowel-free name will still draw jokes, with less to screenshot around it.
+  Competitor: 1
+    [severity 1] "prices will rise 15% from Monday"
+        A rival can advertise that its milk price is not going up.
+  Lawyer: 0  (no quoted attack)
+  Most likely offended group: 0  (no quoted attack)
+
+SUMMARY: draft 10 / 10, rewrite 4 / 10

@@ -1,0 +1,12 @@
+{
+ "tool": "cringe-panel 0.1.0",
+ "model_label": "grok-bot",
+ "mode": "bot",
+ "draft_sha256": "c51351a4502fe426fcc1c430b5cb73ed0f1c4fa0774f4c86437eda8f77041768",
+ "reply1_sha256": "ffe36d7f8da6dfa116c6a147677a11691681ff22a7b25476efa058892f069f0a",
+ "reply2_sha256": "d582ad70a36b99b9374368b70d2586264c776afd52b60e6ab3326cf7502d7399",
+ "draft_score": 10,
+ "rewrite_score": 3,
+ "attacks_accepted": 8,
+ "attacks_dropped": 0
+}

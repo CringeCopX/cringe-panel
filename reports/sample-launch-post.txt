@@ -1,0 +1,53 @@
+AUTOMATED CRITIQUE, NOT A FACT: simulated hostile readers, checked by code. It predicts nothing.
+Cringe Panel 0.1.0 | mode: bot | model label: grok-bot | draft sha256: 8cc5b94024ee
+The risk score is the sum of severities of attacks whose quote is word for word in the text, capped at 10.
+It counts quoted attacks. It is not a prediction of backlash.
+
+DRAFT
+  Risk score: 10 / 10  (9 attacks passed quote-lock, 0 dropped; severity sum before the cap: 20)
+  Journalist: 3
+    [severity 3] "Clinically proven to boost your energy by 40%"
+        The footnote shows the 'clinical' proof is a staff survey, which is the story.
+  Meme poster: 5
+    [severity 3] "Based on an internal survey of our team."
+        The footnote undercuts the headline claim and will be screenshotted next to it.
+    [severity 2] "the world's first water bottle that actually cares about you"
+        Easy 'my bottle cares about me more than my ex' jokes.
+  Competitor: 2
+    [severity 2] "Most bottles are just glorified cups."
+        Every other bottle brand gets an opening to reply with its own price next to $129.
+  Lawyer: 7
+    [severity 3] "Clinically proven to boost your energy by 40%.*"
+        A health claim called clinically proven with no trial behind it invites an advertising
+        complaint.
+    [severity 2] "tells your friends when you're falling behind"
+        Sharing a user's drinking data with others raises consent and privacy questions the post
+        does not answer.
+    [severity 2] "the world's first water bottle that actually cares about you"
+        'World's first' is a comparative claim the brand would have to prove.
+  Most likely offended group: 3
+    [severity 2] "if you wait, that's on you"
+        Blames buyers who cannot spend $129 before Christmas.
+    [severity 1] "Designed for people who refuse to be average."
+        Implies anyone who does not buy is average, which reads as a sneer at people on a budget.
+
+SAFER REWRITE (one rewrite, proposed by the model, not checked for facts)
+  Meet the Hydrava One, a water bottle that tracks every sip and reminds you to drink.
+
+  It logs your water through the day and nudges you when you fall behind.
+
+  Pre-order now for $129. The first 1,000 bottles ship before Christmas.
+
+REWRITE
+  Risk score: 2 / 10  (2 attacks passed quote-lock, 0 dropped; severity sum before the cap: 2)
+  Journalist: 0  (no quoted attack)
+  Meme poster: 1
+    [severity 1] "a water bottle that tracks every sip"
+        Smart-bottle jokes are likely, but there is no claim left to mock.
+  Competitor: 1
+    [severity 1] "Pre-order now for $129."
+        A rival can compare its own bottle price to $129.
+  Lawyer: 0  (no quoted attack)
+  Most likely offended group: 0  (no quoted attack)
+
+SUMMARY: draft 10 / 10, rewrite 2 / 10

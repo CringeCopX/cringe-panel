@@ -1,0 +1,60 @@
+{
+ "attacks": [
+  {
+   "role": "journalist",
+   "quote": "We used an automation partner to write it",
+   "why": "Mentions the partner, so a reporter may still ask who it was.",
+   "severity": 1
+  },
+  {
+   "role": "lawyer",
+   "quote": "That is on us.",
+   "why": "A plain admission; low risk for a notification, but a lawyer would note it.",
+   "severity": 1
+  },
+  {
+   "role": "offended_group",
+   "quote": "about burning off holiday weight",
+   "why": "Repeats the theme of the message, in softer words, to the people it hurt.",
+   "severity": 1
+  }
+ ],
+ "apology_markers": [
+  {
+   "marker": "explicit_apology",
+   "present": true,
+   "quote": "already hard for many of them, and we're sorry"
+  },
+  {
+   "marker": "names_the_harm",
+   "present": true,
+   "quote": "It shamed people about their bodies"
+  },
+  {
+   "marker": "takes_responsibility",
+   "present": true,
+   "quote": "we chose to send it"
+  },
+  {
+   "marker": "addresses_affected",
+   "present": true,
+   "quote": "To everyone the message hurt: we're sorry."
+  },
+  {
+   "marker": "concrete_fix",
+   "present": true,
+   "quote": "a person will review every notification before it is sent"
+  },
+  {
+   "marker": "follow_up",
+   "present": false,
+   "quote": ""
+  },
+  {
+   "marker": "conditional_or_deflecting",
+   "present": false,
+   "quote": ""
+  }
+ ],
+ "rewrite": ""
+}

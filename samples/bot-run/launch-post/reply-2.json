@@ -1,0 +1,18 @@
+{
+ "attacks": [
+  {
+   "role": "meme_poster",
+   "quote": "a water bottle that tracks every sip",
+   "why": "Smart-bottle jokes are likely, but there is no claim left to mock.",
+   "severity": 1
+  },
+  {
+   "role": "competitor",
+   "quote": "Pre-order now for $129.",
+   "why": "A rival can compare its own bottle price to $129.",
+   "severity": 1
+  }
+ ],
+ "apology_markers": [],
+ "rewrite": ""
+}

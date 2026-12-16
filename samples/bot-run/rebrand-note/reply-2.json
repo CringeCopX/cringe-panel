@@ -1,0 +1,24 @@
+{
+ "attacks": [
+  {
+   "role": "journalist",
+   "quote": "The new cartons cost more to make, so prices will rise 15% from Monday.",
+   "why": "Still a story: the rebrand's cost is passed to shoppers, though the post now says it plainly.",
+   "severity": 2
+  },
+  {
+   "role": "meme_poster",
+   "quote": "Oatvale Dairy is now OVLE",
+   "why": "The vowel-free name will still draw jokes, with less to screenshot around it.",
+   "severity": 1
+  },
+  {
+   "role": "competitor",
+   "quote": "prices will rise 15% from Monday",
+   "why": "A rival can advertise that its milk price is not going up.",
+   "severity": 1
+  }
+ ],
+ "apology_markers": [],
+ "rewrite": ""
+}

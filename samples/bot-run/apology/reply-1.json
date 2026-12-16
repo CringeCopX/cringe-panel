@@ -1,0 +1,90 @@
+{
+ "attacks": [
+  {
+   "role": "journalist",
+   "quote": "written by a third-party automation partner",
+   "why": "The apology's main move is blaming a supplier, and that becomes the headline.",
+   "severity": 3
+  },
+  {
+   "role": "journalist",
+   "quote": "Your holiday weight won't burn itself. Get moving.",
+   "why": "The apology repeats the hurtful line in full, ready to quote.",
+   "severity": 2
+  },
+  {
+   "role": "meme_poster",
+   "quote": "We believe in motivating every body",
+   "why": "A pun on 'body' right after a weight-shaming message gets screenshotted.",
+   "severity": 2
+  },
+  {
+   "role": "meme_poster",
+   "quote": "Mistakes were made",
+   "why": "The passive non-apology phrase people already mock on sight.",
+   "severity": 2
+  },
+  {
+   "role": "competitor",
+   "quote": "went out without our usual review",
+   "why": "A rival can promise that a person reads every message it sends.",
+   "severity": 1
+  },
+  {
+   "role": "lawyer",
+   "quote": "written by a third-party automation partner",
+   "why": "Naming a partner as the cause in public can start a dispute with that partner.",
+   "severity": 2
+  },
+  {
+   "role": "offended_group",
+   "quote": "We're sorry if anyone was offended by this message.",
+   "why": "Conditional wording puts the problem on the people who were hurt.",
+   "severity": 3
+  },
+  {
+   "role": "offended_group",
+   "quote": "complicated relationship with food",
+   "why": "Members with eating disorders may read this as the brand naming their problem for them.",
+   "severity": 2
+  }
+ ],
+ "apology_markers": [
+  {
+   "marker": "explicit_apology",
+   "present": true,
+   "quote": "We're sorry if anyone was offended"
+  },
+  {
+   "marker": "names_the_harm",
+   "present": false,
+   "quote": ""
+  },
+  {
+   "marker": "takes_responsibility",
+   "present": false,
+   "quote": ""
+  },
+  {
+   "marker": "addresses_affected",
+   "present": true,
+   "quote": "we know many of our members have a complicated relationship with food during the holidays"
+  },
+  {
+   "marker": "concrete_fix",
+   "present": true,
+   "quote": "all notifications will be reviewed by a person before they are sent"
+  },
+  {
+   "marker": "follow_up",
+   "present": false,
+   "quote": ""
+  },
+  {
+   "marker": "conditional_or_deflecting",
+   "present": true,
+   "quote": "We're sorry if anyone was offended by this message."
+  }
+ ],
+ "rewrite": "A message from the Pacely team\n\nOn Monday we sent some members a push notification about burning off holiday weight. It was wrong to send. It shamed people about their bodies at a time of year that is already hard for many of them, and we're sorry.\n\nWe used an automation partner to write it, but we chose to send it, and it went out without our usual review. That is on us.\n\nFrom now on, a person will review every notification before it is sent.\n\nTo everyone the message hurt: we're sorry. Thank you for being part of the Pacely community."
+}

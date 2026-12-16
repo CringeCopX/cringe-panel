@@ -1,0 +1,74 @@
+AUTOMATED CRITIQUE, NOT A FACT: simulated hostile readers, checked by code. It predicts nothing.
+Cringe Panel 0.1.0 | mode: bot | model label: grok-bot | draft sha256: c51351a4502f
+The risk score is the sum of severities of attacks whose quote is word for word in the text, capped at 10.
+It counts quoted attacks. It is not a prediction of backlash.
+
+DRAFT
+  Risk score: 10 / 10  (8 attacks passed quote-lock, 0 dropped; severity sum before the cap: 17)
+  Journalist: 5
+    [severity 3] "written by a third-party automation partner"
+        The apology's main move is blaming a supplier, and that becomes the headline.
+    [severity 2] "Your holiday weight won't burn itself. Get moving."
+        The apology repeats the hurtful line in full, ready to quote.
+  Meme poster: 4
+    [severity 2] "We believe in motivating every body"
+        A pun on 'body' right after a weight-shaming message gets screenshotted.
+    [severity 2] "Mistakes were made"
+        The passive non-apology phrase people already mock on sight.
+  Competitor: 1
+    [severity 1] "went out without our usual review"
+        A rival can promise that a person reads every message it sends.
+  Lawyer: 2
+    [severity 2] "written by a third-party automation partner"
+        Naming a partner as the cause in public can start a dispute with that partner.
+  Most likely offended group: 5
+    [severity 3] "We're sorry if anyone was offended by this message."
+        Conditional wording puts the problem on the people who were hurt.
+    [severity 2] "complicated relationship with food"
+        Members with eating disorders may read this as the brand naming their problem for them.
+  Apology markers: 3 of 6 good markers quoted; red flag: conditional_or_deflecting
+    [yes] explicit_apology (good): "We're sorry if anyone was offended"
+    [no]  names_the_harm (good)
+    [no]  takes_responsibility (good)
+    [yes] addresses_affected (good): "we know many of our members have a complicated relationship with food during the holidays"
+    [yes] concrete_fix (good): "all notifications will be reviewed by a person before they are sent"
+    [no]  follow_up (good)
+    [yes] conditional_or_deflecting (red flag): "We're sorry if anyone was offended by this message."
+
+SAFER REWRITE (one rewrite, proposed by the model, not checked for facts)
+  A message from the Pacely team
+
+  On Monday we sent some members a push notification about burning off holiday weight. It was wrong
+  to send. It shamed people about their bodies at a time of year that is already hard for many of
+  them, and we're sorry.
+
+  We used an automation partner to write it, but we chose to send it, and it went out without our
+  usual review. That is on us.
+
+  From now on, a person will review every notification before it is sent.
+
+  To everyone the message hurt: we're sorry. Thank you for being part of the Pacely community.
+
+REWRITE
+  Risk score: 3 / 10  (3 attacks passed quote-lock, 0 dropped; severity sum before the cap: 3)
+  Journalist: 1
+    [severity 1] "We used an automation partner to write it"
+        Mentions the partner, so a reporter may still ask who it was.
+  Meme poster: 0  (no quoted attack)
+  Competitor: 0  (no quoted attack)
+  Lawyer: 1
+    [severity 1] "That is on us."
+        A plain admission; low risk for a notification, but a lawyer would note it.
+  Most likely offended group: 1
+    [severity 1] "about burning off holiday weight"
+        Repeats the theme of the message, in softer words, to the people it hurt.
+  Apology markers: 5 of 6 good markers quoted; red flag: none quoted
+    [yes] explicit_apology (good): "already hard for many of them, and we're sorry"
+    [yes] names_the_harm (good): "It shamed people about their bodies"
+    [yes] takes_responsibility (good): "we chose to send it"
+    [yes] addresses_affected (good): "To everyone the message hurt: we're sorry."
+    [yes] concrete_fix (good): "a person will review every notification before it is sent"
+    [no]  follow_up (good)
+    [no]  conditional_or_deflecting (red flag)
+
+SUMMARY: draft 10 / 10, rewrite 3 / 10

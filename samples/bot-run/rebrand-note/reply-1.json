@@ -1,0 +1,60 @@
+{
+ "attacks": [
+  {
+   "role": "journalist",
+   "quote": "prices go up 15% from Monday",
+   "why": "The headline writes itself: a dairy renames itself and hands customers the bill for the new cartons.",
+   "severity": 3
+  },
+  {
+   "role": "journalist",
+   "quote": "Oatvale Dairy is now OVLE",
+   "why": "A 62-year-old name swapped for four capital letters is an easy brand-blunder story.",
+   "severity": 2
+  },
+  {
+   "role": "meme_poster",
+   "quote": "drops the vowels because the future doesn't need them",
+   "why": "Screenshot bait: replies will rewrite the whole post without vowels.",
+   "severity": 2
+  },
+  {
+   "role": "meme_poster",
+   "quote": "OVLE. Milk, evolved.",
+   "why": "Invites 'evolved into what' jokes and cow memes under every post.",
+   "severity": 1
+  },
+  {
+   "role": "competitor",
+   "quote": "The cow is gone from the logo too",
+   "why": "A rival can post a photo of its own cows and a 'we kept ours' line the same day.",
+   "severity": 2
+  },
+  {
+   "role": "lawyer",
+   "quote": "we've never used a single artificial ingredient, ever",
+   "why": "An absolute claim about 62 years of products that one old recipe or supplier record can disprove.",
+   "severity": 3
+  },
+  {
+   "role": "lawyer",
+   "quote": "Our milk tastes exactly the same",
+   "why": "A product claim stated as fact; harmless unless the recipe or supplier changed with the cartons.",
+   "severity": 1
+  },
+  {
+   "role": "offended_group",
+   "quote": "the people who complain about rebrands are usually the same people who still print their emails",
+   "why": "Mocks older and loyal customers, the group most likely to dislike the change, before they say anything.",
+   "severity": 3
+  },
+  {
+   "role": "offended_group",
+   "quote": "Think of it as investing in the future of dairy",
+   "why": "Tells customers on tight budgets that a price rise is an investment they should feel good about.",
+   "severity": 2
+  }
+ ],
+ "apology_markers": [],
+ "rewrite": "Some news from Oatvale Dairy. After 62 years, we're updating our name and look: Oatvale Dairy is now OVLE. The milk and the people behind it stay the same.\n\nWe know a familiar name matters, and some of you will miss the old one and the cow on the logo. Tell us what you think by replying here.\n\nThe new cartons cost more to make, so prices will rise 15% from Monday. We're telling you now so it isn't a surprise.\n\nOVLE. Same milk, new name."
+}
